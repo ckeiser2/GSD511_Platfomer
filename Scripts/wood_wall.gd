@@ -8,7 +8,7 @@ func create_dart_step(hit_position: Vector2, travel_direction: Vector2) -> void:
 		var local_hit: Vector2 = to_local(hit_position)
 		var step_y: float = clampf(
 			snappedf(local_hit.y, 24.0),
-			-144.0,
+			-250.0,
 			-24.0	
 		)
 		var step_x: float = -28.0 if travel_direction.x > 0.0 else 28.0

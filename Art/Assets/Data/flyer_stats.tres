@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyStats" format=3 uid="uid://c80si6kimy4cq"]
+
+[ext_resource type="Script" uid="uid://nx12kv6yoxok" path="res://Scripts/enemy_stats.gd" id="1_2lamk"]
+
+[resource]
+script = ExtResource("1_2lamk")
+archetype = "Flyer"
+patrol_tiles = 16.0
+aggro_range = 4.0
+attack_range = 1.0
+leash_range = 6.0
+move_speed_percent = 25.0
+metadata/_custom_type_script = "uid://nx12kv6yoxok"

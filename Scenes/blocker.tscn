@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c6h3xutlslrs"]
+
+[ext_resource type="Script" uid="uid://tlft5l1n02n8" path="res://Scripts/enemy_brain.gd" id="1_3q0oc"]
+[ext_resource type="Resource" uid="uid://oqoeiqxxrcny" path="res://Art/Assets/Data/blocker_stats.tres" id="2_r0djh"]
+[ext_resource type="Texture2D" uid="uid://emiau8raoyfy" path="res://Art/Free/Items/Fruits/1pineapple.png" id="3_3q0oc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u7x6n"]
+size = Vector2(9.0909, 11.764717)
+
+[node name="Blocker" type="CharacterBody2D" unique_id=936955164]
+position = Vector2(0, -16)
+scale = Vector2(1.670067, 1.2425238)
+script = ExtResource("1_3q0oc")
+stats = ExtResource("2_r0djh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1535800437]
+position = Vector2(-1.2756648, 3.9422364)
+scale = Vector2(0.9700012, 0.85)
+texture = ExtResource("3_3q0oc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1808794633]
+position = Vector2(0.724335, 3.9422383)
+scale = Vector2(1.3200012, 1.3599988)
+shape = SubResource("RectangleShape2D_u7x6n")
+
+[node name="Label" type="Label" parent="." unique_id=1618259346]
+offset_left = -19.160908
+offset_top = -24.144405
+offset_right = 39.839092
+offset_bottom = -1.1444054
+scale = Vector2(0.61678183, 0.8712298)
+text = "Blocker"

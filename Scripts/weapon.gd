@@ -27,6 +27,11 @@ func _ready() -> void:
 	
 func equip() -> bool:
 	if equipped:
+		equipped = true
+		loaded = capacity
+		reserve = starting_reserve
+		show()
+		state_changed.emit()
 		return false
 		
 	equipped = true

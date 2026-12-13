@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyStats" format=3 uid="uid://oqoeiqxxrcny"]
+
+[ext_resource type="Script" uid="uid://nx12kv6yoxok" path="res://Scripts/enemy_stats.gd" id="1_7u5qc"]
+
+[resource]
+script = ExtResource("1_7u5qc")
+archetype = "Blocker"
+patrol_tiles = 0.0
+aggro_range = 4.0
+attack_range = 2.5
+leash_range = 6.0
+move_speed_percent = 30.0
+hits_to_kill = 5
+metadata/_custom_type_script = "uid://nx12kv6yoxok"

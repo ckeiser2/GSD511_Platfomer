@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://di48dwawq23jl"]
+
+[ext_resource type="Script" uid="uid://tlft5l1n02n8" path="res://Scripts/enemy_brain.gd" id="1_otsn8"]
+[ext_resource type="Resource" uid="uid://cdpgyd616h2sn" path="res://Art/Assets/Data/walker_stats.tres" id="2_i5n7i"]
+[ext_resource type="Texture2D" uid="uid://b3qk7oev5eqw8" path="res://Art/Free/Main Characters/Pink Man/Jump (32x32).png" id="3_otsn8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u7x6n"]
+
+[node name="Walker" type="CharacterBody2D" unique_id=1175686852]
+position = Vector2(0, -16)
+script = ExtResource("1_otsn8")
+stats = ExtResource("2_i5n7i")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1810404892]
+scale = Vector2(0.8252053, 0.8556392)
+texture = ExtResource("3_otsn8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1671930135]
+scale = Vector2(1.3200012, 1.3599988)
+shape = SubResource("RectangleShape2D_u7x6n")
+
+[node name="Label" type="Label" parent="." unique_id=304868848]
+offset_left = -24.0
+offset_top = -39.0
+offset_right = 31.0
+offset_bottom = -16.0
+text = "Walker"
