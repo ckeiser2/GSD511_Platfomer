@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="GSD_511_Platformer"
-run/main_scene="uid://b6ynueplok5d5"
+run/main_scene="uid://dfnfj7esyy3qc"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -24,6 +24,10 @@ window/size/window_height_override=765
 window/subwindows/embed_subwindows=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[global_group]
+
+player=""
 
 [input]
 

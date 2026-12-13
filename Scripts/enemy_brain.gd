@@ -19,7 +19,10 @@ var dash_left := 0.0
 
 func _ready() -> void:
 	home = global_position
-	player = get_tree().get_first_node_in_group("Player")
+	player = get_tree().get_first_node_in_group("player")
+	#if player == null:
+	#	push_warning("Player could not be found through group")
+	#	return
 	if stats == null:
 		push_warning("Assign an EnemyStats resource to %s" % name)
 		return

@@ -52,24 +52,24 @@ z_index = 10
 position = Vector2(336, 142)
 jump_height = -300.0
 
+[node name="Weapon" parent="Player" index="4" unique_id=1373711997]
+capacity = 100
+starting_reserve = 100
+reload_duration = 0.5
+
 [node name="MaskedDude" parent="." unique_id=363089949 instance=ExtResource("4_81xng")]
-visible = false
-position = Vector2(814, 135)
+position = Vector2(998, 390)
 
 [node name="MaskedDude2" parent="." unique_id=963795309 instance=ExtResource("4_81xng")]
-visible = false
-position = Vector2(936, 135)
+position = Vector2(1285, 390)
 
 [node name="MaskedDude3" parent="." unique_id=849683135 instance=ExtResource("4_81xng")]
-visible = false
-position = Vector2(843, 365)
+position = Vector2(692, 358)
 
 [node name="MaskedDude4" parent="." unique_id=1903744093 instance=ExtResource("4_81xng")]
-visible = false
 position = Vector2(1652, 51)
 
 [node name="MaskedDude5" parent="." unique_id=2123900065 instance=ExtResource("4_81xng")]
-visible = false
 position = Vector2(1471, 365)
 
 [node name="DartPickup" parent="." unique_id=584922557 instance=ExtResource("5_wqkje")]
